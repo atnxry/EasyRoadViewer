@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root>
+<Camera>
+<CameraName value="Basler acA1920-40gc (24135826)"/>
+<TriggerMode value="Off"/>
+<TriggerSelector value="FrameStart"/>
+<TriggerSource value="Software"/>
+<ExposureMode value="Timed"/>
+<ExposureTime value="200"/>
+<Gain value="239"/>
+<PixelFormat value="BayerRG8"/>
+<GainAuto value="Continuous"/>
+<GainAutoEnable value="0"/>
+<EnableFrameRate value="1"/>
+<FrameRate value="13"/>
+<StatusSelector value="FrameTriggerWait"/>
+<Width value="1920"/>
+<Height value="1200"/>
+<StorageDir value="D:\【注意】测试目录"/>
+<PrefixName value="C217640402640402A"/>
+</Camera>
+<Camera>
+<CameraName value="Basler acA1920-40gc (24423527)"/>
+<TriggerMode value="Off"/>
+<TriggerSelector value="FrameStart"/>
+<TriggerSource value="Software"/>
+<ExposureMode value="Timed"/>
+<ExposureTime value="200"/>
+<Gain value="239"/>
+<PixelFormat value="BayerRG8"/>
+<GainAuto value="Continuous"/>
+<GainAutoEnable value="0"/>
+<EnableFrameRate value="1"/>
+<FrameRate value="10"/>
+<StatusSelector value="FrameTriggerWait"/>
+<Width value="1920"/>
+<Height value="1200"/>
+<StorageDir value="D:\【注意】测试目录"/>
+<PrefixName value="C217640402640402A"/>
+</Camera>
+<Camera>
+<CameraName value="Basler acA1920-40gc (24449728)"/>
+<TriggerMode value="Off"/>
+<TriggerSelector value="FrameStart"/>
+<TriggerSource value="Software"/>
+<ExposureMode value="Timed"/>
+<ExposureTime value="1061"/>
+<Gain value="108"/>
+<PixelFormat value="YUV422_YUYV_Packed"/>
+<GainAuto value="Off"/>
+<GainAutoEnable value="0"/>
+<EnableFrameRate value="1"/>
+<FrameRate value="10"/>
+<StatusSelector value="FrameTriggerWait"/>
+<Width value="1920"/>
+<Height value="1200"/>
+<StorageDir value="D:\【注意】测试目录"/>
+<PrefixName value="C217640402640402A"/>
+</Camera>
+<Camera>
+<CameraName value="Basler acA1920-40gc (24449727)"/>
+<TriggerMode value="Off"/>
+<TriggerSelector value="FrameStart"/>
+<TriggerSource value="Software"/>
+<ExposureMode value="Timed"/>
+<ExposureTime value="200"/>
+<Gain value="239"/>
+<PixelFormat value="BayerRG8"/>
+<GainAuto value="Continuous"/>
+<GainAutoEnable value="0"/>
+<EnableFrameRate value="1"/>
+<FrameRate value="10"/>
+<StatusSelector value="FrameTriggerWait"/>
+<Width value="1920"/>
+<Height value="1200"/>
+<StorageDir value="D:\【注意】测试目录\景观图像\20230915\C217640402640402A_233209\"/>
+<PrefixName value="C217640402640402A"/>
+</Camera>
+</Root>

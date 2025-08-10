@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root>
+<SysParams>
+<VersionRelease value="539165465"/>
+<!-- 一张图片的编码器计数值 -->
+<EncoderCounter value="16384"/>
+<!-- 软触发开关:1软触发,0:硬触发(注意:需要同时在MVS中设置软触发开关)  -->
+<SimulatorMode value="0"/>
+<!-- 记录IRI中间数据到文件,记录在Files目录下 -->
+<RecordIRIMidData value="1"/>
+<!-- 海康相机的图片质量,取值1~99(数字越大画质越高) -->
+<HykonImageQuality value="50"/>
+</SysParams>
+</Root>

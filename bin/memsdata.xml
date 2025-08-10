@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<node>
+<curve>
+<com data="COM2"/>
+<bps data="115200"/>
+<diskpath data="D:\【注意】测试目录\BUMP\20230915\C217640402640402A_233209\"/>
+<pathprefix data="C217640402640402A_ACC__0.000_20230915233209"/>
+</curve>
+</node>

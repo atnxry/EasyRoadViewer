@@ -1,0 +1,47 @@
+#ifndef __LEDO_ERRNO_H__
+#define __LEDO_ERRNO_H__
+
+enum
+{
+    LEDO_EFAILED    = -1000,
+    LEDO_EPERM      = -1,
+    LEDO_ENOENT     = -2,
+    LEDO_ESRCH      = -3,
+    LEDO_EINTR      = -4,
+    LEDO_EIO        = -5,
+    LEDO_ENXIO      = -6,
+    LEDO_E2BIG      = -7,
+    LEDO_ENOEXEC    = -8,
+    LEDO_EBADF      = -9,
+    LEDO_ECHILD     = -10,
+    LEDO_EAGAIN     = -11,
+    LEDO_ENOMEM     = -12,
+    LEDO_EACCES     = -13,
+    LEDO_EFAULT     = -14,
+    LEDO_ENOTBLK    = -15,
+    LEDO_EBUSY      = -16,
+    LEDO_EEXIST     = -17,
+    LEDO_EXDEV      = -18,
+    LEDO_ENODEV     = -19,
+    LEDO_ENOTDIR    = -20,
+    LEDO_EISDIR     = -21,
+    LEDO_EINVAL     = -22,
+    LEDO_ENFILE     = -23,
+    LEDO_EMFILE     = -24,
+    LEDO_ENOTTY     = -25,
+    LEDO_ETXTBSY    = -26,
+    LEDO_EFBIG      = -27,
+    LEDO_ENOSPC     = -28,
+    LEDO_ESPIPE     = -29,
+    LEDO_EROFS      = -30,
+    LEDO_EMLINK     = -31,
+    LEDO_ENEXIST    = -32,
+    LEDO_ENSURPPT   = -33,
+    LEDO_EEMPTY     = -34,
+    LEDO_EMATCH     = -35,
+    LEDO_ETIMEOUT   = -36,
+    LEDO_EUNEXPECTED= -37,
+    LEDO_ESUCCESS   = 0,
+};
+
+#endif

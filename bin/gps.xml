@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<node>
+<gps>
+<com data="COM7"/>
+<bps data="38400"/>
+<byte_size data="8"/>
+<timeout data="5"/>
+<overlap data="0.100000"/>
+<h data="2.100000"/>
+<path data="D:\【注意】测试目录\LBI\C217640402640402A-LBI-0.000-20230915233209.CSV"/>
+</gps>
+</node>

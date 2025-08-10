@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Root>
+<PreParams>
+<CameraName value="Basler acA1920-40gc (24135826)"/>
+<AdName value="合肥市"/>
+<AdProvince value="安徽省"/>
+<AdDigitCode value="340100"/>
+<ManagerUnitName value="安徽省公路局"/>
+<CheckUnitName value="七星工程测试有限公司"/>
+<CheckerName value="丁彬"/>
+<DriverName value="王龙宝"/>
+<LoadCode value="K4105"/>
+<LoadLineName value=""/>
+<StartPoint value="汽车西站"/>
+<EndPoint value="养护公司"/>
+<StartPile value="1"/>
+<ConfigPath value="D:\【注意】测试目录"/>
+<ConfigPathBackup value=""/>
+<CheckConfigPathBackup value="0"/>
+<LoadLineLen value="1"/>
+<LoadType value="0"/>
+<LoadStyle value="0"/>
+<CheckDirection value="0"/>
+<TechLevel value="1"/>
+<LanexLine value="1"/>
+<chkLanex value="1"/>
+</PreParams>
+<PreParams>
+<CameraName value="GEV_MV-CL042-91GM_DA0057935"/>
+<AdDigitCode value="340100"/>
+<AdName value="合肥市"/>
+<AdProvince value="安徽省"/>
+<ManagerUnitName value="安徽省公路局"/>
+<CheckUnitName value="七星工程测试有限公司"/>
+<CheckerName value="丁彬"/>
+<DriverName value="王龙宝"/>
+<LoadCode value="K4105"/>
+<LoadLineName value=""/>
+<StartPoint value="汽车西站"/>
+<EndPoint value="养护公司"/>
+<StartPile value="1"/>
+<ConfigPath value="D:\【注意】测试目录"/>
+<ConfigPathBackup value=""/>
+<CheckConfigPathBackup value="0"/>
+<LoadLineLen value="1"/>
+<LoadType value="0"/>
+<LoadStyle value="0"/>
+<CheckDirection value="0"/>
+<TechLevel value="1"/>
+<LanexLine value="1"/>
+<chkLanex value="1"/>
+</PreParams>
+<PreParams>
+<CameraName value="Basler acA1920-40gc (24423527)"/>
+<AdDigitCode value="340800"/>
+<AdName value="安庆市"/>
+<AdProvince value="安徽省"/>
+<ManagerUnitName value="高速集团"/>
+<CheckUnitName value="乐道"/>
+<CheckerName value=""/>
+<DriverName value=""/>
+<LoadCode value="S231"/>
+<LoadLineName value=""/>
+<StartPoint value=""/>
+<EndPoint value=""/>
+<StartPile value="1"/>
+<ConfigPath value="D:\【注意】测试目录"/>
+<ConfigPathBackup value=""/>
+<CheckConfigPathBackup value="0"/>
+<LoadLineLen value="1000"/>
+<LoadType value="1"/>
+<LoadStyle value="0"/>
+<CheckDirection value="0"/>
+<TechLevel value="1"/>
+<LanexLine value="0"/>
+<chkLanex value="0"/>
+</PreParams>
+<PreParams>
+<CameraName value="Hikrobot_MV-CL042-91GM_K62993687"/>
+<AdDigitCode value="340800"/>
+<AdName value="安庆市"/>
+<AdProvince value="安徽省"/>
+<ManagerUnitName value="高速集团"/>
+<CheckUnitName value="乐道"/>
+<CheckerName value=""/>
+<DriverName value=""/>
+<LoadCode value="S231"/>
+<LoadLineName value=""/>
+<StartPoint value=""/>
+<EndPoint value=""/>
+<StartPile value="1"/>
+<ConfigPath value="D:\【注意】测试目录"/>
+<ConfigPathBackup value=""/>
+<CheckConfigPathBackup value="0"/>
+<LoadLineLen value="1000"/>
+<LoadType value="1"/>
+<LoadStyle value="0"/>
+<CheckDirection value="0"/>
+<TechLevel value="1"/>
+<LanexLine value="0"/>
+<chkLanex value="0"/>
+</PreParams>
+<PreParams>
+<CameraName value="Basler acA1920-40gc (24449728)"/>
+<AdDigitCode value="441803"/>
+<AdName value="清新区"/>
+<AdProvince value="广东省"/>
+<ManagerUnitName value="清远市交通局"/>
+<CheckUnitName value="广东承信"/>
+<CheckerName value=""/>
+<DriverName value=""/>
+<LoadCode value="CA56441803"/>
+<LoadLineName value=""/>
+<StartPoint value="太平坑"/>
+<EndPoint value="二堙"/>
+<StartPile value="1"/>
+<OffsetStartPile value="256"/>
+<ConfigPath value="D:\【注意】测试目录"/>
+<ConfigPathBackup value=""/>
+<CheckConfigPathBackup value="0"/>
+<LoadLineLen value="2240"/>
+<LoadType value="0"/>
+<LoadStyle value="0"/>
+<CheckDirection value="0"/>
+<TechLevel value="1"/>
+<LanexLine value="0"/>
+<chkLanex value="1"/>
+</PreParams>
+<PreParams>
+<CameraName value="Hikrobot_MV-CL042-91GM_K62993651"/>
+<AdDigitCode value="441803"/>
+<AdName value="清新区"/>
+<AdProvince value="广东省"/>
+<ManagerUnitName value="清远市交通局"/>
+<CheckUnitName value="广东承信"/>
+<CheckerName value=""/>
+<DriverName value=""/>
+<LoadCode value="CA56441803"/>
+<LoadLineName value=""/>
+<StartPoint value="太平坑"/>
+<EndPoint value="二堙"/>
+<StartPile value="1"/>
+<OffsetStartPile value="256"/>
+<ConfigPath value="D:\【注意】测试目录"/>
+<ConfigPathBackup value=""/>
+<CheckConfigPathBackup value="0"/>
+<LoadLineLen value="2240"/>
+<LoadType value="0"/>
+<LoadStyle value="0"/>
+<CheckDirection value="0"/>
+<TechLevel value="1"/>
+<LanexLine value="0"/>
+<chkLanex value="1"/>
+</PreParams>
+<PreParams>
+<CameraName value="Basler acA1920-40gc (24449727)"/>
+<AdDigitCode value="640402"/>
+<AdName value="原州区"/>
+<AdProvince value="宁夏回族自治区"/>
+<ManagerUnitName value="1212"/>
+<CheckUnitName value="1212"/>
+<CheckerName value=""/>
+<DriverName value=""/>
+<LoadCode value="C217640402"/>
+<LoadLineName value="二十里铺-柯庄路"/>
+<StartPoint value=""/>
+<EndPoint value=""/>
+<StartPile value="1"/>
+<OffsetStartPile value="256"/>
+<ConfigPath value="D:\【注意】测试目录"/>
+<ConfigPathBackup value=""/>
+<CheckConfigPathBackup value="0"/>
+<LoadLineLen value="8066"/>
+<LoadType value="0"/>
+<LoadStyle value="0"/>
+<CheckDirection value="0"/>
+<TechLevel value="1"/>
+<LanexLine value="1"/>
+<chkLanex value="0"/>
+</PreParams>
+<PreParams>
+<CameraName value="Hikrobot_MV-CL042-91GM_K62993667"/>
+<AdDigitCode value="640402"/>
+<AdName value="原州区"/>
+<AdProvince value="宁夏回族自治区"/>
+<ManagerUnitName value="1212"/>
+<CheckUnitName value="1212"/>
+<CheckerName value=""/>
+<DriverName value=""/>
+<LoadCode value="C217640402"/>
+<LoadLineName value="二十里铺-柯庄路"/>
+<StartPoint value=""/>
+<EndPoint value=""/>
+<StartPile value="1"/>
+<OffsetStartPile value="256"/>
+<ConfigPath value="D:\【注意】测试目录"/>
+<ConfigPathBackup value=""/>
+<CheckConfigPathBackup value="0"/>
+<LoadLineLen value="8066"/>
+<LoadType value="0"/>
+<LoadStyle value="0"/>
+<CheckDirection value="0"/>
+<TechLevel value="1"/>
+<LanexLine value="1"/>
+<chkLanex value="0"/>
+</PreParams>
+</Root>

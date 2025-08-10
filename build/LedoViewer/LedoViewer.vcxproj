@@ -1,0 +1,368 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{2A55CFEF-6135-479A-A6F4-C472988A27E9}</ProjectGuid>
+    <RootNamespace>LedoViewer</RootNamespace>
+    <Keyword>MFCProj</Keyword>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+    <EmbedManifest>false</EmbedManifest>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+    <IntDir>$(Platform)\$(Configuration)\</IntDir>
+    <OutDir>$(Platform)\$(Configuration)\</OutDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0804</Culture>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0804</Culture>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>.\include\;$(PYLON_DEV_DIR)\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <AdditionalLibraryDirectories>.\lib\;$(PYLON_DEV_DIR)\lib\Win32;$(PYLON_LINK32);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0804</Culture>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_DEPRECATE;_SCL_SECURE_NO_DEPRECATE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>.\;$(MVCAM_COMMON_RUNENV)\Includes;..\..\include\SQLite3;..\..\include\LedoViewer;$(PYLON_DEV_DIR)\include;$(OPENCV_HOME)\include;$(OPENCV_HOME)\modules\androidcamera\include\;$(OPENCV_HOME)\modules\calib3d\include\;$(OPENCV_HOME)\modules\contrib\include\;$(OPENCV_HOME)\modules\core\include\;$(OPENCV_HOME)\modules\dynamicuda\include\;$(OPENCV_HOME)\modules\features2d\include\;$(OPENCV_HOME)\modules\flann\include\;$(OPENCV_HOME)\modules\gpu\include\;$(OPENCV_HOME)\modules\highgui\include\;$(OPENCV_HOME)\modules\imgproc\include\;$(OPENCV_HOME)\modules\java\include\;$(OPENCV_HOME)\modules\legacy\include\;$(OPENCV_HOME)\modules\ml\include\;$(OPENCV_HOME)\modules\nonfree\include\;$(OPENCV_HOME)\modules\objdetect\include\;$(OPENCV_HOME)\modules\ocl\include\;$(OPENCV_HOME)\modules\photo\include\;$(OPENCV_HOME)\modules\stitching\include\;$(OPENCV_HOME)\modules\superres\include\;$(OPENCV_HOME)\modules\ts\include\;$(OPENCV_HOME)\modules\video\include\;$(OPENCV_HOME)\modules\videostab\include\;$(OPENCV_HOME)\modules\viz\include\;$(OPENCV_HOME)\modules\world\include\;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DisableSpecificWarnings>4244;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <AdditionalLibraryDirectories>$(MVCAM_COMMON_RUNENV)\Libraries\win64;.\lib\;$(PYLON_DEV_DIR)\lib\x64;$(PYLON_LINK32);$(OPENCV_HOME)\compile\lib\Release;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>opencv_imgproc2411.lib;opencv_core2411.lib;opencv_highgui2411.lib;MvCameraControl.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <UACExecutionLevel>RequireAdministrator</UACExecutionLevel>
+      <OutputFile>..\..\bin\TynonViewer.exe</OutputFile>
+      <ProgramDatabaseFile>$(TargetDir)TynonViewer.pdb</ProgramDatabaseFile>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0804</Culture>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <PreBuildEvent>
+      <Command>
+      </Command>
+    </PreBuildEvent>
+    <PostBuildEvent>
+      <Command>copy  /y $(Platform)\$(Configuration)\TynonViewer.pdb ..\..\bin\</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <None Include="LedoViewer.reg" />
+    <None Include="ReadMe.txt" />
+    <None Include="res\bitmap1.bmp" />
+    <None Include="res\classview.bmp" />
+    <None Include="res\classview_hc.bmp" />
+    <None Include="res\class_view.ico" />
+    <None Include="res\class_view_hc.ico" />
+    <None Include="res\ctrlpannel.ico" />
+    <None Include="res\explorer.bmp" />
+    <None Include="res\explorer_hc.bmp" />
+    <None Include="res\fileview.bmp" />
+    <None Include="res\fileview_hc.bmp" />
+    <None Include="res\file_view.ico" />
+    <None Include="res\file_view_hc.ico" />
+    <None Include="res\laser.ico" />
+    <None Include="res\lasermems.ico" />
+    <None Include="res\LedoViewer.ico" />
+    <None Include="res\LedoViewer.rc2" />
+    <None Include="res\LedoViewerDoc.ico" />
+    <None Include="res\logo.bmp" />
+    <None Include="res\mems.ico" />
+    <None Include="res\menuimages.bmp" />
+    <None Include="res\menuimages_hc.bmp" />
+    <None Include="res\output_wnd.ico" />
+    <None Include="res\output_wnd_hc.ico" />
+    <None Include="res\properties.bmp" />
+    <None Include="res\properties_hc.bmp" />
+    <None Include="res\properties_wnd.ico" />
+    <None Include="res\properties_wnd_hc.ico" />
+    <None Include="res\sort.bmp" />
+    <None Include="res\sort_hc.bmp" />
+    <None Include="res\speedboard4.bmp" />
+    <None Include="res\Toolbar.bmp" />
+    <None Include="res\Toolbar256.bmp" />
+    <None Include="UserImages.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\include\LedoViewer\ad.h" />
+    <ClInclude Include="..\..\include\LedoViewer\AutoPacketSizeConfiguration.h" />
+    <ClInclude Include="..\..\include\LedoViewer\CameraListSelectDlg.h" />
+    <ClInclude Include="..\..\include\LedoViewer\CameraPreConfigDlg.h" />
+    <ClInclude Include="..\..\include\LedoViewer\ChildFrm.h" />
+    <ClInclude Include="..\..\include\LedoViewer\ClassView.h" />
+    <ClInclude Include="..\..\include\LedoViewer\cledocameractlparamssetdlg.h" />
+    <ClInclude Include="..\..\include\LedoViewer\cledocamerapylonparamssetdlg.h" />
+    <ClInclude Include="..\..\include\LedoViewer\cledogpsdataparamssetdlg.h" />
+    <ClInclude Include="..\..\include\LedoViewer\cmemsparamsset.h" />
+    <ClInclude Include="..\..\include\LedoViewer\console_data.h" />
+    <ClInclude Include="..\..\include\LedoViewer\CtrlPannelDlg.h" />
+    <ClInclude Include="..\..\include\LedoViewer\CtrlPannelDoc.h" />
+    <ClInclude Include="..\..\include\LedoViewer\CtrlPannelView.h" />
+    <ClInclude Include="..\..\include\LedoViewer\curve_data_cache.h" />
+    <ClInclude Include="..\..\include\LedoViewer\DynamicParamRoadInfoSetDlg.h" />
+    <ClInclude Include="..\..\include\LedoViewer\DynamicParamSetDlg.h" />
+    <ClInclude Include="..\..\include\LedoViewer\FileView.h" />
+    <ClInclude Include="..\..\include\LedoViewer\IRI.h" />
+    <ClInclude Include="..\..\include\LedoViewer\LaserDoc.h" />
+    <ClInclude Include="..\..\include\LedoViewer\LaserMemsDoc.h" />
+    <ClInclude Include="..\..\include\LedoViewer\LaserMemsView.h" />
+    <ClInclude Include="..\..\include\LedoViewer\LaserView.h" />
+    <ClInclude Include="..\..\include\LedoViewer\LedoViewer.h" />
+    <ClInclude Include="..\..\include\LedoViewer\LedoViewerDoc.h" />
+    <ClInclude Include="..\..\include\LedoViewer\LedoViewerView.h" />
+    <ClInclude Include="..\..\include\LedoViewer\ledo_bitmap_cache.h" />
+    <ClInclude Include="..\..\include\LedoViewer\ledo_camera.h" />
+    <ClInclude Include="..\..\include\LedoViewer\ledo_camera_ctrl.h" />
+    <ClInclude Include="..\..\include\LedoViewer\ledo_camera_mgr.h" />
+    <ClInclude Include="..\..\include\LedoViewer\ledo_config.h" />
+    <ClInclude Include="..\..\include\LedoViewer\ledo_define.h" />
+    <ClInclude Include="..\..\include\LedoViewer\ledo_deps.h" />
+    <ClInclude Include="..\..\include\LedoViewer\ledo_errno.h" />
+    <ClInclude Include="..\..\include\LedoViewer\ledo_gps.h" />
+    <ClInclude Include="..\..\include\LedoViewer\ledo_gpsdata_proc.h" />
+    <ClInclude Include="..\..\include\LedoViewer\ledo_list.h" />
+    <ClInclude Include="..\..\include\LedoViewer\ledo_log.h" />
+    <ClInclude Include="..\..\include\LedoViewer\ledo_mfc.h" />
+    <ClInclude Include="..\..\include\LedoViewer\ledo_preparams.h" />
+    <ClInclude Include="..\..\include\LedoViewer\ledo_pylon.h" />
+    <ClInclude Include="..\..\include\LedoViewer\ledo_pylon_camera.h" />
+    <ClInclude Include="..\..\include\LedoViewer\ledo_sys_monitor.h" />
+    <ClInclude Include="..\..\include\LedoViewer\ledo_ui_def.h" />
+    <ClInclude Include="..\..\include\LedoViewer\MainFrm.h" />
+    <ClInclude Include="..\..\include\LedoViewer\Markup.h" />
+    <ClInclude Include="..\..\include\LedoViewer\MemsDoc.h" />
+    <ClInclude Include="..\..\include\LedoViewer\MemsView.h" />
+    <ClInclude Include="..\..\include\LedoViewer\MFC.h" />
+    <ClInclude Include="..\..\include\LedoViewer\OutputWnd.h" />
+    <ClInclude Include="..\..\include\LedoViewer\PropertiesWnd.h" />
+    <ClInclude Include="..\..\include\LedoViewer\PylonStringHelpers.h" />
+    <ClInclude Include="..\..\include\LedoViewer\ResetStartPileDlg.h" />
+    <ClInclude Include="..\..\include\LedoViewer\resource.h" />
+    <ClInclude Include="..\..\include\LedoViewer\RoadParamConfig.h" />
+    <ClInclude Include="..\..\include\LedoViewer\RoadParamConfigDlg.h" />
+    <ClInclude Include="..\..\include\LedoViewer\road_param_mgr.h" />
+    <ClInclude Include="..\..\include\LedoViewer\stdafx.h" />
+    <ClInclude Include="..\..\include\LedoViewer\sync.h" />
+    <ClInclude Include="..\..\include\LedoViewer\sysconf.h" />
+    <ClInclude Include="..\..\include\LedoViewer\targetver.h" />
+    <ClInclude Include="..\..\include\LedoViewer\ThreadCtrl.h" />
+    <ClInclude Include="..\..\include\LedoViewer\ViewTree.h" />
+    <ClInclude Include="..\..\include\LedoViewer\wr_iripbi.h" />
+    <ClInclude Include="..\..\include\LedoViewer\xml.h" />
+    <ClInclude Include="resource.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\source\LedoViewer\ad.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\CameraListSelectDlg.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\CameraPreConfigDlg.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\ChildFrm.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\ClassView.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\cledocameractlparamssetdlg.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\cledocamerapylonparamssetdlg.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\cledogpsdataparamssetdlg.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\cmemsparamsset.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\console_data.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\CtrlPannelDlg.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\CtrlPannelDoc.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\CtrlPannelView.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\curve_data_cache.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\DynamicParamRoadInfoSetDlg.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\DynamicParamSetDlg.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\FileView.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\IRI.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\LaserDoc.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\LaserMemsDoc.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\LaserMemsView.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\LaserView.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\LedoViewer.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\LedoViewerDoc.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\LedoViewerView.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\ledo_bitmap_cache.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\ledo_camera.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\ledo_camera_ctrl.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\ledo_camera_mgr.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\ledo_config.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\ledo_gps.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\ledo_gpsdata_proc.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\ledo_list.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\ledo_log.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\ledo_preparams.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\ledo_sys_monitor.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\MainFrm.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\Markup.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\MemsDoc.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\MemsView.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\MFC.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\OutputWnd.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\PropertiesWnd.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\PylonStringHelpers.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\ResetStartPileDlg.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\RoadParamConfig.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\RoadParamConfigDlg.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\road_param_mgr.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\stdafx.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\sync.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\sysconf.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\ThreadCtrl.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\ViewTree.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\wr_iripbi.cpp" />
+    <ClCompile Include="..\..\source\LedoViewer\xml.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="LedoViewer.rc" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <ProjectExtensions>
+    <VisualStudio>
+      <UserProperties RESOURCE_FILE="LedoViewer.rc" />
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>
